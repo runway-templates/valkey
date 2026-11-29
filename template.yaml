@@ -8,8 +8,9 @@ metadata:
   displayName: Valkey
   description: |
     In-memory key-value store. Open-source fork of Redis, maintained by the
-    Linux Foundation, and wire-compatible with Redis clients. Single instance
-    with AOF persistence on a volume. Not reachable from the internet.
+    Linux Foundation, and wire-compatible with Redis clients. Single-node
+    setup with AOF persistence on a volume. Reachable from your apps on your
+    organization's network.
   category: cache
   tags: [valkey, redis, cache, kv, queue, pubsub, oss]
   logo: ./logo.svg

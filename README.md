@@ -3,8 +3,7 @@
 [Valkey](https://valkey.io) template for Runway. In-memory key-value store,
 open-source fork of Redis, wire-compatible with Redis clients.
 
-Single instance with AOF persistence on a volume. No replication, no
-failover.
+Single-node setup with AOF persistence on a volume.
 
 > [!TIP]
 > Found a problem, or have an idea for this template?
