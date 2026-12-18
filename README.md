@@ -32,7 +32,7 @@ runway app show --app=my-valkey
 
 | Input | Default | Notes |
 | --- | --- | --- |
-| `image_tag` | `9.1.2-alpine` | 9.1 stable, 8.1 previous line |
+| `image_tag` | `9.2.2` | 9.2 stable, 9.1 and 8.1 previous lines |
 | `maxmemory_policy` | `noeviction` | `noeviction` for a queue/datastore, `allkeys-lru` for a cache |
 | `appendfsync` | `everysec` | `always` loses nothing on a crash but is much slower |
 

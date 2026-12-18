@@ -4,7 +4,7 @@ kind: Template
 
 metadata:
   name: valkey
-  version: 0.2.0
+  version: 0.3.0
   displayName: Valkey
   description: |
     In-memory key-value store. Open-source fork of Redis, maintained by the
@@ -23,15 +23,18 @@ metadata:
 inputs:
   image_tag:
     type: string
-    default: "9.1.2-alpine"
+    default: "9.2.2"
     enum:
+      - "9.2.2"
+      - "9.1.5"
       - "9.1.2-alpine"
       - "9.1.2-trixie"
+      - "8.1.13"
       - "8.1.10-alpine"
       - "8.1.10-trixie"
     description: |
-      Valkey version. 9.1 is current stable, 8.1 is the previous line. The AOF
-      format is forward-compatible, so upgrades need no dump.
+      Valkey version. The AOF format is forward-compatible, so upgrades need
+      no dump.
 
   maxmemory_policy:
     type: string
